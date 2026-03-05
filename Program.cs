@@ -12,3 +12,7 @@ for(int x = 0; x < 3; x++)
     productos.Add(id, nombre);
 }
 
+foreach (var item in productos)
+{
+    Console.WriteLine($"ID: {item.Key}, Nombre: {item.Value}. ");
+}
